@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Inquiry Form</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+
+    <h1>Service Inquiry Form</h1>
+
+    <p>Fill out the form below.</p>
+
+</header>
+
+<main>
+
+<svg width="120" height="120" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="45" fill="#2563eb"/>
+    <text x="50"
+          y="58"
+          text-anchor="middle"
+          fill="white"
+          font-size="24"
+          font-family="Arial"
+          font-weight="bold">
+        TN
+    </text>
+</svg>
+
+<form>
+
+<label>Full Name</label>
+
+<input
+type="text"
+required
+placeholder="Enter your full name">
+
+<label>Email Address</label>
+
+<input
+type="email"
+required
+placeholder="example@email.com">
+
+<label>Phone Number</label>
+
+<input
+type="tel"
+pattern="[0-9]{11}"
+required
+placeholder="09XXXXXXXXX">
+
+<label>Preferred Date</label>
+
+<input
+type="date"
+required>
+
+<label>Type of Service</label>
+
+<select required>
+
+<option value="">Select a Service</option>
+
+<option>Web Development</option>
+
+<option>Software Development</option>
+
+<option>Technical Support</option>
+
+<option>UI/UX Design</option>
+
+</select>
+
+<label>Message</label>
+
+<textarea
+rows="5"
+required
+placeholder="Type your inquiry here..."></textarea>
+
+<button type="submit">
+Submit Inquiry
+</button>
+
+</form>
+
+<br>
+
+<a href="index.html" class="btn">
+Back to Home
+</a>
+
+</main>
+
+<footer>
+
+<p>&copy; 2026 TechNova Solutions</p>
+
+</footer>
+
+</body>
+</html>
